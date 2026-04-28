@@ -1,3 +1,4 @@
+<img width="1163" height="656" alt="Screenshot 2026-04-20 161149" src="https://github.com/user-attachments/assets/be547bcf-11ca-45c6-9fd3-d30a797ccfd7" />
 # E-commerce Sales Analysis
 
 ## Objective
